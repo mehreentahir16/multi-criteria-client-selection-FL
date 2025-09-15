@@ -1,10 +1,6 @@
 # Multi-Criterion Client Selection for Efficient Federated Learning
 
-This repository contains the official implementation of the paper:
-
-**Multi-Criterion Client Selection for Efficient Federated Learning**  
-
-Published in Proceedings of the AAAI Symposium Series 2024.  
+This repository contains the official implementation of the paper: [**Multi-Criterion Client Selection for Efficient Federated Learning**](https://ojs.aaai.org/index.php/AAAI-SS/article/view/31227) published in Proceedings of the AAAI Symposium Series 2024.  
 
 Our code is built on top of the [LEAF](https://github.com/TalwalkarLab/leaf) framework and extends it to support client selection strategies based on multiple criteria such as hardware, network, cost, etc.
 
